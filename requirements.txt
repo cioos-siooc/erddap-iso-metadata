@@ -37,7 +37,7 @@ python-dateutil==2.8.0
 pytz==2019.1
 PyYAML==5.4
 pyyaml-include==1.1.1.1
-requests==2.22.0
+requests==2.33.0
 requests-ntlm==1.1.0
 requests-toolbelt==0.9.1
 setuptools==65.5.1
