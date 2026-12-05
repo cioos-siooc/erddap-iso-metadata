@@ -18,7 +18,7 @@ exchangelib==1.12.5
 future==0.17.1
 gitdb2==2.0.5
 GitPython==2.1.11
-idna==2.8
+idna==3.15
 isodate==0.6.0
 Jinja2==2.11.3
 lxml==4.9.1
