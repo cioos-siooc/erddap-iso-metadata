@@ -31,7 +31,7 @@ pip==21.1
 pycparser==2.19
 Pydap==3.2.2
 pygeometa==0.3.0
-Pygments==2.7.4
+Pygments==2.20.0
 PyMySQL==0.9.3
 python-dateutil==2.8.0
 pytz==2019.1
