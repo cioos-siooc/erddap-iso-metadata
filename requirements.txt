@@ -49,4 +49,4 @@ stevedore==1.30.1
 tzlocal==2.0.0
 urllib3==1.26.5
 WebOb==1.8.5
-zeep==3.3.1
+zeep==5.0.0
